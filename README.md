@@ -1,4 +1,4 @@
-# Self-Healing Distributed Cache (Project 05 — Backend Mastery)
+# Self-Healing Distributed Cache
 
 Your own Redis-like cluster in **pure Java** — no external libraries, no
 Spring, no Maven dependency downloads needed. Just JDK 11+ and `javac`.
@@ -76,19 +76,19 @@ Open **3 separate terminals** (this is the whole point — independent processes
 **Terminal 1:**
 ```bash
 cd out
-java -cp . com.yatin.selfheal.CacheNode --id=n1 --port=8081 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+java -cp . com.aarati.selfheal.CacheNode --id=n1 --port=8081 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
 ```
 
 **Terminal 2:**
 ```bash
 cd out
-java -cp . com.yatin.selfheal.CacheNode --id=n2 --port=8082 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+java -cp . com.aarati.selfheal.CacheNode --id=n2 --port=8082 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
 ```
 
 **Terminal 3:**
 ```bash
 cd out
-java -cp . com.yatin.selfheal.CacheNode --id=n3 --port=8083 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+java -cp . com.aarati.selfheal.CacheNode --id=n3 --port=8083 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
 ```
 
 `--rf=2` means every key is stored on its primary owner **plus one
@@ -125,7 +125,7 @@ node(s) actually own that key.
 **Step A — start continuous traffic** against node 1 in a 4th terminal:
 ```bash
 cd out
-java -cp . com.yatin.selfheal.DemoClient http://localhost:8081 100
+java -cp . com.aarati.selfheal.DemoClient http://localhost:8081 100
 ```
 It prints running success/failure counters once a second.
 
