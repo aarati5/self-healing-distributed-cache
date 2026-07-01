@@ -1,4 +1,4 @@
-package com.yatin.selfheal;
+package com.aarati.selfheal;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;

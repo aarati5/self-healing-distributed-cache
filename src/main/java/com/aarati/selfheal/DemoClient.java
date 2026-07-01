@@ -1,4 +1,4 @@
-package com.yatin.selfheal;
+package com.aarati.selfheal;
 
 import java.util.concurrent.atomic.AtomicLong;
 
@@ -9,7 +9,7 @@ import java.util.concurrent.atomic.AtomicLong;
  * the live demo for requirement 07.
  *
  * Usage:
- *   java -cp out com.yatin.selfheal.DemoClient http://localhost:8081
+ *   java -cp out com.aarati.selfheal.DemoClient http://localhost:8081
  *
  * While it's running, in another terminal, find and kill one of the OTHER
  * node processes (e.g. `jps` then `kill -9 <pid>`), then watch the
@@ -21,7 +21,7 @@ public class DemoClient {
 
     public static void main(String[] args) throws Exception {
         if (args.length < 1) {
-            System.out.println("usage: java com.yatin.selfheal.DemoClient http://localhost:8081");
+            System.out.println("usage: java com.aarati.selfheal.DemoClient http://localhost:8081");
             return;
         }
         String coordinator = args[0];

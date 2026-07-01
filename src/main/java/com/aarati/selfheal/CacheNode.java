@@ -1,13 +1,13 @@
-package com.yatin.selfheal;
+package com.aarati.selfheal;
 
 /**
  * Entry point. Run one instance of this per cache node.
  *
  * Example (3-node cluster, replication factor 2), run each in its own terminal:
  *
- *   java -cp out com.yatin.selfheal.CacheNode --id=n1 --port=8081 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
- *   java -cp out com.yatin.selfheal.CacheNode --id=n2 --port=8082 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
- *   java -cp out com.yatin.selfheal.CacheNode --id=n3 --port=8083 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+ *   java -cp out com.aarati.selfheal.CacheNode --id=n1 --port=8081 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+ *   java -cp out com.aarati.selfheal.CacheNode --id=n2 --port=8082 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
+ *   java -cp out com.aarati.selfheal.CacheNode --id=n3 --port=8083 --peers=n1@localhost:8081,n2@localhost:8082,n3@localhost:8083 --rf=2
  */
 public class CacheNode {
 
