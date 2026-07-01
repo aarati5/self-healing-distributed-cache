@@ -1,0 +1,6 @@
+out/ 
+*.class 
+*.log 
+n1.pid 
+n2.pid 
+n3.pid
